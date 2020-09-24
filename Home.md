@@ -11,8 +11,7 @@ For our task we can try DFS with Adjacency matrix to traverse the rectangular su
 
 Let's assume the mower in the initial position(0,0) Lower left
 
-
-https://github.com/Vickyapril/lawnMower/issues/1#issue-707760493
+![](https://github.com/Vickyapril/lawnMower/issues/1#issue-707760493)
 
 
 
